@@ -54,10 +54,9 @@
       : [[t('projects'), '#j-catalog'], [t('skillsNav'), '#j-skills'], [t('pathNav'), '#j-parcours'], ['Contact', '#j-contact']];
     const c = cv(true);
     return `<header class="topbar"><div class="topbar-in">
-<button type="button" class="brand" data-act="to-intent">Noah Savoye</button>
+<div class="brandcol"><button type="button" class="brand" data-act="to-intent">Noah Savoye</button><button type="button" class="textbtn back" data-act="to-intent">‹ ${esc(t('backLabel'))}</button></div>
 <nav class="nav" aria-label="Sections">${nav.map((n) => `<a href="${n[1]}">${esc(n[0])}</a>`).join('')}<a href="${GH}">GitHub ↗</a></nav>
 <div class="tools">
-<button type="button" class="textbtn" data-act="to-intent">‹ ${esc(t('backLabel'))}</button>
 <div class="seg" role="group" aria-label="Langue / Language">
 <button type="button" data-act="set-fr" aria-pressed="${state.lang === 'fr'}">FR</button>
 <button type="button" data-act="set-en" aria-pressed="${state.lang === 'en'}">EN</button>
