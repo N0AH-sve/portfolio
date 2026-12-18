@@ -57,7 +57,7 @@
 <button type="button" class="brand" data-act="to-intent">Noah Savoye</button>
 <nav class="nav" aria-label="Sections">${nav.map((n) => `<a href="${n[1]}">${esc(n[0])}</a>`).join('')}<a href="${GH}">GitHub ↗</a></nav>
 <div class="tools">
-<button type="button" class="textbtn" data-act="switch">${esc(t('switchLabel'))}</button>
+<button type="button" class="textbtn" data-act="to-intent">‹ ${esc(t('backLabel'))}</button>
 <div class="seg" role="group" aria-label="Langue / Language">
 <button type="button" data-act="set-fr" aria-pressed="${state.lang === 'fr'}">FR</button>
 <button type="button" data-act="set-en" aria-pressed="${state.lang === 'en'}">EN</button>
@@ -282,7 +282,6 @@ ${copyBlock()}
     if (act === 'to-intent') return go('intent');
     if (act === 'to-freelance') return go('freelance');
     if (act === 'to-jobs') return go('jobs');
-    if (act === 'switch') return go(state.path === 'freelance' ? 'jobs' : 'freelance');
     if (act === 'set-fr' || act === 'set-en') { const y = window.scrollY; state.lang = act.slice(4); history.replaceState(null, '', urlFor()); render(); window.scrollTo(0, y); return; }
     if (act.indexOf('ctx:') === 0) { state.ctx = act.slice(4); return renderCatalog(); }
     if (act.indexOf('tech:') === 0) { const g = act.slice(5); state.tech = state.tech === g ? null : g; return renderCatalog(); }

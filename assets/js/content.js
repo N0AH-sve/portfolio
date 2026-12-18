@@ -12,7 +12,7 @@ const T = {
   fDesc: ['Vous avez un besoin en IA, en solution web ou en développement C/C++, et cherchez quelqu’un pour l’analyser et le livrer.', 'You need AI, a web solution or C/C++ development, and want someone to analyse and deliver it.'],
   jTitle: ['Stage, CDD, CDI, événement', 'Internship, contract, full-time, event'],
   jDesc: ['Vous recrutez, vous cherchez un stagiaire, ou vous organisez un événement.', 'You are hiring, looking for an intern, or organising an event.'],
-  switchLabel: ['Changer de parcours', 'Switch path'],
+  backLabel: ['Retour', 'Back'],
   where: ['Paris, Nantes ou à distance', 'Paris, Nantes or remote'],
   fKicker: ['Freelance · IA, web, C et C++', 'Freelance · AI, web, C and C++'],
   fH1a: ['Votre besoin.', 'Your need.'], fH1b: ['La bonne solution.', 'The right solution.'],
